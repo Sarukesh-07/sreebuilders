@@ -1,4 +1,3 @@
-
 {
   "name": "sree-builders-frontend",
   "private": true,
@@ -11,9 +10,9 @@
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^5.4.14",
+    "mongoose": "^9.14.1",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
-  },
-  "devDependencies": {}
+    "react-dom": "^18.3.1",
+    "vite": "^5.4.14"
+  }
 }
